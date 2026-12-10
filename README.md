@@ -7,13 +7,13 @@ Passionate about building real-world software solutions, exploring Artificial In
 
 About Me
 
-- 🔭 Building real-world software and AI-powered applications
-- 🌱 Learning Java, Spring Boot, Full Stack Development, AI/ML and IoT
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and emerging technologies
-- 🧠 Practicing Data Structures and Algorithms on LeetCode
-- 🚀 Founder of **Hortvise, Pythoware and Centric**
-- 💡 Believe in learning by building and solving real-world problems
-- 🎯 Goal: Become a skilled Software Engineer and Tech Creator
+- Building real-world software and AI-powered applications
+- Learning Java, Spring Boot, Full Stack Development, AI/ML and IoT
+- Interested in Artificial Intelligence, Machine Learning, and emerging technologies
+- Practicing Data Structures and Algorithms on LeetCode
+- Founder of **Hortvise, Pythoware and Centric**
+- Believe in learning by building and solving real-world problems
+- Goal: Become a skilled Software Engineer and Tech Creator
 
 
 Tech Stack
@@ -37,10 +37,10 @@ Featured Projects
 
 Project : Description 
 
-- 🌱 Hortvise : Smart agricultural advisory application for farmers 
-- 🤖 Pythoware : AI-powered plant analysis and disease detection system 
-- 🌦️ ResiliTwin : Climate resilience platform for farmers and citizens 
-- 💻 Centric : Software development project used to track centric sheets 
+- Hortvise : Smart agricultural advisory application for farmers 
+- Pythoware : AI-powered plant analysis and disease detection system 
+- ResiliTwin : Climate resilience platform for farmers and citizens 
+- Centric : Software development project used to track centric sheets 
 
 Currently Exploring
 
@@ -53,8 +53,8 @@ Currently Exploring
 
 Let's Connect
 
-- 💼 LinkedIn: linkedin.com/in/ajith-kumar-r-66173b338/
-- 🐙 GitHub: https://github.com/Ajith202005
-- 📧 Email: ajith202005@gmail.com
+- LinkedIn: linkedin.com/in/ajith-kumar-r-66173b338/
+- GitHub: https://github.com/Ajith202005
+- Email: ajith202005@gmail.com
 
 Building. Learning. Innovating. Repeating.
